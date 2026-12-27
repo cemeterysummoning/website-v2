@@ -44,24 +44,26 @@
 {#if research}
     <table class="md:table-fixed table-auto w-[98%]"><tbody>
     {#snippet entry(year, txt, name, link, ls)}
-        <tr><td class="year w-1/4 border-y-2 align-top">{year}</td>
+        <tr><td class="year w-1/5 border-y-2 align-top">{year}</td>
             <td>{txt} <a href={link}>{name}</a> <br> <Info info={ls} /></td>
         </tr>
     {/snippet}
     {@render entry("05/2026 —", "research assistant with the", "Programming Languages and Verification Group", "http://plv.csail.mit.edu/", [
-        'Working with Joonhyup Lee and Elvis Liu on formal verification for FPGA modules, towards implementing safety protocols within data center facilities',
-        'Implemented cryptographic hashing modules in Bluespec SystemVerilog (BSV) and proved correctness and performance theorems with the Rocq Prover'
+        'Undergraduate researcher with Dr. Adam Chlipala\'s PLV group, working with Joonhyup Lee and Elvis Liu on formal verification for FPGA hardware.',
+        'Developing and implementing safety protocols for AI compute within data center facilities.',
+        'Implemented cryptographic hashing algorithms and message authentication codes in Bluespec SystemVerilog (BSV), proved correctness and performance theorems with the Rocq Theorem Prover.',
+        'Coauthor on a pending submission to PLDI for my work on proving functional and timing correctness with modular deployments of a SHA256 cryptographic primitive.'
     ])}
-
     {@render entry("02/2026 — 08/2026", "research assistant with the", "MIT Visualization Group", "https://vis.csail.mit.edu", [
+        'Worked as an undergraduate researcher with Dr. Arvind Satyanarayan on multiple projects relating to visualization and human-computer interaction.',
         'Worked with Dr. Josh Pollock for GoFish, a library for a formal and declarative visualization grammar; designed UIs for robust API documentation and implemented area partition features for TreeMap visualizations',
         'Working with Arnav Verma on modeling natural language responses to visualizations; designing a domain-specific language equipped with a set of cognitive operators and a type system to express the inferences viewers make when viewing a visualization',
         'Reasoning about cognitive affordances of different visual operators present within a graph that enable or repress different understandings and interpretations compared to others'
     ])}
     {@render entry("10/2024 — 01/2026", "research assistant with", "MIT FutureTech", "https://futuretech.mit.edu/", [
-        'Worked with Dr. Jayson Lynch as part of the Measuring Progress in Algorithms group',
-        'Surveyed and analyzed time and space complexity of quantum algorithms',
-        'Contributed complexity data to the Quantum Economic Advantage Calculator'
+        'Worked with Dr. Jayson Lynch as part of the Measuring Progress in Algorithms project.',
+        'Surveyed and analyzed time and space complexity of quantum algorithms to document the progress being made in the frontiers of quantum algorithm development.',
+        'Contributed complexity data to the Quantum Economic Advantage Calculator.'
     ])}
     {@render entry("01/2026", "digital humanities researcher with", "MIT Concourse", "https://concourse.mit.edu", [
         "Worked with Dr. Daniel Keliher and Dr. Erica Zimmer, examining the EEBO-TCP/VEP Early Modern Science collection",
@@ -70,20 +72,21 @@
     ])}
     {@render entry("09/2025 — 12/2025", "research assistant with", "MIT IDSS", "https://idss.mit.edu", [
         "Worked with Dr. Crystal Lee and Prof. Catherine D'ignazio on performing qualitative coding on cross-disciplinary scholarship on the conception of a carceral technology",
-        'Qualitative research into the proliferation of carceral technologies throughout society'
+        'This involved conducting qualitative research into instances of fieldwork relating to carceral technologies across anthropology, sociology, law, and other social science-based fields.'
     ])}
     {@render entry("06/2025 — 08/2025", "undergraduate research fellow at", "NIST", "https://www.nist.gov/surf", [
         'Work as part of the NIST Summer Undergraduate Research Fellowship',
         'Worked with Dr. Justyna Zwolak and Dr. Merritt Losert on optimizing latched readouts of quantum dot hybrid qubits',
-        'Designed a U-Net-based image processing pipeline for line and point localization from charge stability diagrams',
-        'Presented a poster at the 2025 Quantum Computing Program Review (QCPR)'
+        'Designed a U-Net-based image processing pipeline for line and point localization from charge stability diagrams (CSDs), which are integral to localizing readout locations for QDHQ-based devices.',
+        'Presented a poster at the 2025 Quantum Computing Program Review (QCPR)',
+        'Author on a pending submission to PRX Intelligence (arXiv:2609.05686).'
     ])}
     {@render entry("05/2023 — 03/2024", "research assistant with", "UMD CCRL", "https://ccrl.umd.edu/", [
         'Worked with Dr. Yancy Diaz-Mercado in the Collaborative Controls and Robotics Lab (CCRL)',
         'Created software for advancing remote robotic actuation projects', 
         "Programmed training data annotation program from HTML, CSS, and JavaScript for Google DeepMind's TAPIR point-wise tracking model",
         "Researched agent tracking and control theory for MagnetoSuture, an autonomous, minimally invasive, and tetherless surgical system",
-        "Presented a poster at the IEEE Integrated STEM Education Conference 2024: Facilitating a Hands-On Approach to Open and Modular Engineering Projects through Software Design and Data Collection"
+        "Presented a poster at the IEEE Integrated STEM Education Conference 2024: Facilitating a Hands-On Approach to Open and Modular Engineering Projects through Software Design and Data Collection (doi: 10.1109/ISEC61299.2024.10665240)"
     ])}
 </tbody></table>
 {/if}
@@ -92,15 +95,19 @@
 {#if work}
 <table class="md:table-fixed table-auto w-[98%]"><tbody>
     {#snippet entry(year, txt, name, link, ls)}
-        <tr><td class="year w-1/4 border-y-2 align-top">{year}</td>
+        <tr><td class="year w-1/5 border-y-2 align-top">{year}</td>
             <td>{txt} <a href={link}>{name}</a> <br> <Info info={ls} /></td>
         </tr>
     {/snippet}
+    <!-- {@render entry("06/2027 —", "software engineering intern at", "Google", "https://about.google/company-info/", [
+        "interning with the Spanner Graph team at Google Cloud",
+        "working on agentic workflows for knowledge graph construction from set ontologies"
+    ])} -->
     {@render entry("02/2026 —", "undergraduate teaching assistant for", "6.1210: Introduction to Algorithms", "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/", [
         "MIT EECS teaching staff for the introductory algorithms course",
         "Taught fundamental topics in algorithm design and analysis, such as dynamic programming, data structure analysis, and graph problem reductions"
     ])}
-    {@render entry("10/2026 —", "grader for", "18.404: Introduction to the Theory of Computation", "https://math.mit.edu/~sipser/18404/", [
+    {@render entry("10/2026 — 12/2026", "grader for", "18.404: Introduction to the Theory of Computation", "https://math.mit.edu/~sipser/18404/", [
         "MIT Math/EECS grading staff under Dr. Michael Sipser"
     ])}
     {@render entry("02/2026 — 05/2026", "undergraduate teaching assistant for", "CC.1802: Multivariable Calculus", "https://concourse.mit.edu/class/cc-1802/", [
@@ -136,18 +143,38 @@
 
 {#if education} 
 <table class="md:table-fixed table-auto w-[98%]"><tbody>
-    <tr><td class="year w-1/5 border-y-2">2024 -</td><td>Massachusetts Institute of Technology</td></tr>
-    <tr><td class="year">2020 - 2024</td><td>Science, Mathematics, and Computer Science Program at Montgomery Blair</td></tr>
-    <tr><td class="year">2022</td><td>MIT Beaver Works Summer Institute in Quantum Software</td></tr>
+    <tr><td class="year w-1/5 border-y-2">2024 -</td><td>Massachusetts Institute of Technology
+        <ol class="pl-4 text-sm">
+        <li>→ B.S. in Computer Science (6-3)</li>
+        <li>→ IEEE Eta Kappa Nu honor society inductee</li>
+        <li>→ Tau Beta Pi Engineering honor society member</li>
+        <li>→ Laureates and Leaders scholar</li>
+        </ol>
+    </td></tr>
+    <tr><td class="year">2020 - 2024</td><td>Montgomery Blair High school
+        <ol class="pl-4 text-sm"><li>→ Science, Mathematics, and Computer Science Magnet Program</li></ol>
+    </td></tr>
+    <tr><td class="year">2022</td><td>MIT Beaver Works Summer Institute in Quantum Software
+        <ol class="pl-4 text-sm">
+        <li>→ Dr. Bob Berman Award for Excellence in Engineering</li>
+        </ol>
+    </td></tr>
 </tbody></table>
 
 <h2 id="coursework">coursework and credits</h2>
 {#snippet course(year, ls)}
-        <tr><td class="year w-1/4 border-y-2 align-top">{year}</td>
+        <tr><td class="year w-1/5 border-y-2 align-top">{year}</td>
             <td><Info info={ls} /></td>
         </tr>
     {/snippet}
 <table class="md:table-fixed table-auto w-[98%]"><tbody>
+    {@render course("Fall 2026", [
+        '6.S057  — Verified Software Engineering',
+        '6.5430  — Quantum Complexity Theory',
+        '18.435  — Quantum Computation',
+        'STS.410 — Technology and Capital',
+        'STS.083 — Computers and Social Change',
+    ])}
     {@render course("Spring 2026", [
         '6.1903  — Introduction to Low-level Programming in C and Assembly',
         '6.1910  — Computation Structures',
@@ -174,6 +201,12 @@
         'CC.5111 — Principles of Chemical Science',
         'CC.110  — Becoming Human: Ancient Greek Perspectives on the Good Life',
         '6.2020  — Electronics Project Laboratory'
+    ])}
+    {@render course("IAP subjects", [
+        '18.063  — Matrix Calculus',
+        '6.S191  — Introduction to Deep Learning',
+        '6.S183  — A Practical Introduction to Diffusion Models',
+        '6.S086  — Elementary Category Theory and Type Theory',
     ])}
     {@render course("ASEs", [
         '6.1200  — Mathematics for Computer Science',
